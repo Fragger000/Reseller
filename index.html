@@ -210,7 +210,7 @@ $("themeToggle").textContent=document.documentElement.dataset.theme==="dark"?"â˜
 // Scrappa Price Intelligence
 // API key stays exclusively in the Cloudflare Worker secret.
 // -----------------------------
-const PRICE_API_BASE = localStorage.getItem("resellOS.priceApiBase") || "";
+const PRICE_API_BASE = "https://resellos-scrappa.jeromegimborn.workers.dev";
 let priceSearchResults = [];
 let priceWatchlist = [];
 try { priceWatchlist = JSON.parse(localStorage.getItem("resellOS.priceWatchlist") || "[]"); if (!Array.isArray(priceWatchlist)) priceWatchlist=[]; } catch { priceWatchlist=[]; }
